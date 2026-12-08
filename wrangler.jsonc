@@ -1,0 +1,13 @@
+{
+  "name": "it-gpa-ranking",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
